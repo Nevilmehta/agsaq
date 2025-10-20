@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "product_name": "Free Version of Growthink’s Ultimate Real Estate Business Plan Template",
+      "features": [
+        "A free version of the real estate business plan template.",
+        "Includes sections for Executive Summary, Company Overview, Industry Analysis, Customer Analysis, Competitive Analysis, Marketing Plan, Operations Plan, Management Team, Financial Plan, and Appendix.",
+        "Provides sample content to guide users in filling out each section."
+      ],
+      "pricing": "Free",
+      "customer_support": "Not explicitly mentioned in the provided text, but likely through email or website contact forms.",
+      "loyalty": "Not applicable for the free version.",
+      "other_insights": "This is a limited version of the paid template, with integrated financial graphs and charts removed. The purpose of this free version is likely to entice users to upgrade to the full, paid version. It emphasizes the professional guidance and comprehensive financial projections offered in the paid version."
+    },
+    {
+      "product_name": "Growthink’s Ultimate Real Estate Business Plan Template (Paid Version)",
+      "features": [
+        "Step-by-step professional guidance to complete the business plan.",
+        "Complete financial projections, including a 5-year Income Statement, Balance Sheet, and Cash Flow Statement that are automatically built when the user inputs relevant data.",
+        "Customizable",
+        "Contains tables of Startup Costs, 5 Year Annual Income Statement, 5 Year Annual Balance Sheet, 5 Year Annual Cash Flow Statement, Quarterly Income Statement for First 3 Years, Quarterly Balance Sheet for First 3 Years and Quarterly Cash Flow Statement for First 3 Years."
+      ],
+      "pricing": "Available at https://businessplantemplate.growthink.com/Real-Estate/",
+      "customer_support": "Not explicitly mentioned in the provided text, but likely through email or website contact forms.",
+      "loyalty": "Not mentioned in the provided text.",
+      "other_insights": "This template is positioned as a time-saving and cost-effective alternative to hiring an accountant for financial projections. It's aimed at entrepreneurs who want to quickly and expertly complete their business plan."
+    }
+  ]
+}

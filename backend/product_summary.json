@@ -1,0 +1,30 @@
+{
+  "products": [
+    {
+      "product_name": "Free Version of Growthink’s Ultimate Real Estate Business Plan Template",
+      "features": [
+        "Free version of a business plan template",
+        "Sections for Executive Summary, Company Overview, Industry Analysis, Customer Analysis, Competitive Analysis, Marketing Plan, Operations Plan, Management Team, and Financial Plan",
+        "Sample content provided within each section to guide the user",
+        "Focuses on residential real estate brokerage firms specializing in home sales and rentals"
+      ],
+      "pricing": "Free",
+      "customer_support": "Not explicitly mentioned in the free version, but implied support exists for the paid version.",
+      "loyalty": "Not applicable for the free version.",
+      "other_insights": "This is a limited version of a paid template. Integrated financial graphs and charts have been removed. The free version serves as a sample and guide."
+    },
+    {
+      "product_name": "Growthink’s Ultimate Real Estate Business Plan Template (Paid Version)",
+      "features": [
+        "Step-by-step professional guidance to complete a business plan",
+        "Complete financial projections: 5-year Income Statement, Balance Sheet, and Cash Flow Statement automatically built based on user inputs",
+        "Customizable",
+        "Includes detailed financial projections: Startup Costs, 5 Year Annual Income Statement, 5 Year Annual Balance Sheet, 5 Year Annual Cash Flow Statement, Quarterly Income Statement for First 3 Years, Quarterly Balance Sheet for First 3 Years, Quarterly Cash Flow Statement for First 3 Years"
+      ],
+      "pricing": "Available at https://businessplantemplate.growthink.com/Real-Estate/",
+      "customer_support": "Implied, but not explicitly mentioned. Likely included with the paid version.",
+      "loyalty": "Not applicable.",
+      "other_insights": "The template aims to save users time and money compared to hiring an accountant for financial projections."
+    }
+  ]
+}

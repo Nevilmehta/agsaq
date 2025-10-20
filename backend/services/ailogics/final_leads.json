@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Nevil Mehta",
+    "last_message": "hello",
+    "last_contacted": "2025-10-17T00:33:53.806768",
+    "status": "engaged",
+    "sentiment": "neutral"
+  },
+  {
+    "name": "Rohit Pingulkar",
+    "last_message": "paid one please",
+    "last_contacted": "2025-10-17T17:56:46.241220",
+    "status": "engaged",
+    "sentiment": "neutral"
+  },
+  {
+    "name": "kushal",
+    "last_message": "what r the features ?",
+    "last_contacted": "2025-10-17T19:07:38.757145",
+    "status": "engaged",
+    "sentiment": "neutral"
+  }
+]
